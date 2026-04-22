@@ -1,0 +1,8 @@
+html,
+body,
+#root {
+  width: 400px;
+  height: 140px;
+  overflow: hidden;
+  background: transparent;
+}
